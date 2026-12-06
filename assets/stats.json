@@ -2,7 +2,7 @@
   "contributions": 491,
   "commits": 297,
   "thisYear": 489,
-  "current": 1,
+  "current": 0,
   "longest": 6,
   "added": 148650,
   "removed": 37197,
@@ -45,5 +45,5 @@
       "pct": 1.3359938503118722
     }
   ],
-  "updated": "2026-12-05T11:57:34.776Z"
+  "updated": "2026-12-06T11:55:09.310Z"
 }
