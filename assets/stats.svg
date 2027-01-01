@@ -17,7 +17,7 @@
 </style>
 <rect x="1" y="1" width="998" height="434" rx="14" fill="#0a0a0f" stroke="#ff2e3b" stroke-opacity=".6"/>
 <text x="34" y="46" class="head">florin@radasanu:~$ cat /proc/stats <tspan class="cursor">█</tspan></text>
-<text x="966" y="46" text-anchor="end" class="muted">auto-updated 2026-12-31 · private repos included</text>
+<text x="966" y="46" text-anchor="end" class="muted">auto-updated 2027-01-01 · private repos included</text>
 
   <g class="tile" style="animation-delay:0.28s">
     <rect x="34" y="74" width="222.5" height="104" rx="10" fill="#111118" stroke="#2a1216"/>
@@ -58,7 +58,7 @@
     <rect x="191.66666666666666" y="192" width="143.66666666666666" height="88" rx="10" fill="#111118" stroke="#2a1216"/>
     <rect x="191.66666666666666" y="206" width="3" height="60" rx="1.5" fill="#ff2e3b"/>
     <text x="209.66666666666666" y="218" class="label">THIS YEAR</text>
-    <text x="209.66666666666666" y="248" class="num">495</text>
+    <text x="209.66666666666666" y="248" class="num">0</text>
     <text x="209.66666666666666" y="266" class="sub">contributions</text>
   </g>
   <g class="tile" style="animation-delay:0.76s">
